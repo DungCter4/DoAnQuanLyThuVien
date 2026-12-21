@@ -1,0 +1,119 @@
+[
+  {
+    "SOPHIEU": "PMT_2512150716246",
+    "MASACH": "S02",
+    "SOLUONG": 1.0,
+    "GHICHU": "",
+    "MACUON": "S02-C1",
+    "TINHTRANGSACHKHIMUON": "nguyên vẹn",
+    "SOTIENPHAT": 0.0
+  },
+  {
+    "SOPHIEU": "PMT_2512210415140",
+    "MASACH": "S10",
+    "SOLUONG": 1.0,
+    "GHICHU": "",
+    "MACUON": "S10-C1",
+    "TINHTRANGSACHKHIMUON": "nguyên vẹn",
+    "SOTIENPHAT": 0.0
+  },
+  {
+    "SOPHIEU": "PMT_2512210415140",
+    "MASACH": "S10",
+    "SOLUONG": 1.0,
+    "GHICHU": "",
+    "MACUON": "S10-C2",
+    "TINHTRANGSACHKHIMUON": "nguyên vẹn",
+    "SOTIENPHAT": 0.0
+  },
+  {
+    "SOPHIEU": "PMT_2512210415140",
+    "MASACH": "S10",
+    "SOLUONG": 1.0,
+    "GHICHU": "",
+    "MACUON": "S10-C3",
+    "TINHTRANGSACHKHIMUON": "nguyên vẹn",
+    "SOTIENPHAT": 0.0
+  },
+  {
+    "SOPHIEU": "PMT_2512230931088",
+    "MASACH": "S01",
+    "SOLUONG": 1.0,
+    "GHICHU": "",
+    "MACUON": "S01-C1",
+    "TINHTRANGSACHKHIMUON": "",
+    "SOTIENPHAT": 0.0
+  },
+  {
+    "SOPHIEU": "PMT_2512230931088",
+    "MASACH": "S01",
+    "SOLUONG": 1.0,
+    "GHICHU": "gngfnn",
+    "MACUON": "S01-C2",
+    "TINHTRANGSACHKHIMUON": "",
+    "SOTIENPHAT": 0.0
+  },
+  {
+    "SOPHIEU": "PMT_2512230932207",
+    "MASACH": "S01",
+    "SOLUONG": 1.0,
+    "GHICHU": "",
+    "MACUON": "S01-C3",
+    "TINHTRANGSACHKHIMUON": "nguyên vẹn",
+    "SOTIENPHAT": 0.0
+  },
+  {
+    "SOPHIEU": "PMT_2512230934287",
+    "MASACH": "S04",
+    "SOLUONG": 1.0,
+    "GHICHU": "",
+    "MACUON": "S04-C1",
+    "TINHTRANGSACHKHIMUON": "nguyên vẹn",
+    "SOTIENPHAT": 0.0
+  },
+  {
+    "SOPHIEU": "PMT_2512230934287",
+    "MASACH": "S04",
+    "SOLUONG": 1.0,
+    "GHICHU": "",
+    "MACUON": "S04-C2",
+    "TINHTRANGSACHKHIMUON": "nguyên vẹn",
+    "SOTIENPHAT": 0.0
+  },
+  {
+    "SOPHIEU": "PMT_2512230934287",
+    "MASACH": "S04",
+    "SOLUONG": 1.0,
+    "GHICHU": "",
+    "MACUON": "S04-C3",
+    "TINHTRANGSACHKHIMUON": "nguyên vẹn",
+    "SOTIENPHAT": 0.0
+  },
+  {
+    "SOPHIEU": "PMT_2512230935031",
+    "MASACH": "S01",
+    "SOLUONG": 1.0,
+    "GHICHU": "",
+    "MACUON": "S01-C4",
+    "TINHTRANGSACHKHIMUON": "nguyên vẹn",
+    "SOTIENPHAT": 0.0
+  },
+  {
+    "SOPHIEU": "PMT_2512230935185",
+    "MASACH": "S03",
+    "SOLUONG": 1.0,
+    "GHICHU": "",
+    "MACUON": "S03-C1",
+    "TINHTRANGSACHKHIMUON": "nguyên vẹn",
+    "SOTIENPHAT": 0.0
+  },
+  {
+    "SOPHIEU": "PMT_2512230935352",
+    "MASACH": "S02",
+    "SOLUONG": 1.0,
+    "GHICHU": "",
+    "MACUON": "S02-C1",
+    "TINHTRANGSACHKHIMUON": "nguyên vẹn",
+    "SOTIENPHAT": 0.0
+  }
+]

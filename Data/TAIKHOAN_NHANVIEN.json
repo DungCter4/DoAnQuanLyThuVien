@@ -1,0 +1,52 @@
+[
+  {
+    "MANHANVIEN": "NV01",
+    "HOTEN": "Nguyễn Văn A",
+    "MATKHAU": "123456",
+    "NAMSINH": "12/05/1990",
+    "GIOITINH": "Nam",
+    "SDT": "0911111111",
+    "GHICHU": null,
+    "QUYEN": "ADMIN"
+  },
+  {
+    "MANHANVIEN": "NV02",
+    "HOTEN": "Trần Thị BBBB",
+    "MATKHAU": "123456",
+    "NAMSINH": "1992/10/20",
+    "GIOITINH": "Nữ",
+    "SDT": "0922222222",
+    "GHICHU": "",
+    "QUYEN": "NHANVIEN"
+  },
+  {
+    "MANHANVIEN": "NV04",
+    "HOTEN": "Phạm Thị G",
+    "MATKHAU": "mk12",
+    "NAMSINH": "01/12/1995",
+    "GIOITINH": "Nữ",
+    "SDT": "0944444444",
+    "GHICHU": "",
+    "QUYEN": "NHANVIEN"
+  },
+  {
+    "MANHANVIEN": "NV05",
+    "HOTEN": "Hoàng Văn E",
+    "MATKHAU": "nvE2024",
+    "NAMSINH": "07/071993",
+    "GIOITINH": "Nam",
+    "SDT": "0955555555",
+    "GHICHU": null,
+    "QUYEN": "NHANVIEN"
+  },
+  {
+    "MANHANVIEN": "NV03",
+    "HOTEN": "Phạm Thị Hoa",
+    "MATKHAU": "123456",
+    "NAMSINH": "22/03/1995",
+    "GIOITINH": "Nữ",
+    "SDT": "0563333333",
+    "GHICHU": "",
+    "QUYEN": "NHANVIEN"
+  }
+]

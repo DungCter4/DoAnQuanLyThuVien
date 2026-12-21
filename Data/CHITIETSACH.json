@@ -1,0 +1,429 @@
+[
+  {
+    "MaCuon": "S01-C1",
+    "MaSach": "S01",
+    "KeSach": "K1",
+    "TinhTrangSach": "Nguyên vẹn",
+    "TinhTrangMuon": "Đang mượn"
+  },
+  {
+    "MaCuon": "S01-C2",
+    "MaSach": "S01",
+    "KeSach": "K1",
+    "TinhTrangSach": "Nguyên vẹn",
+    "TinhTrangMuon": "Đang mượn"
+  },
+  {
+    "MaCuon": "S01-C3",
+    "MaSach": "S01",
+    "KeSach": "K1",
+    "TinhTrangSach": "nguyên vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S01-C4",
+    "MaSach": "S01",
+    "KeSach": "K1",
+    "TinhTrangSach": "nguyên vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S01-C5",
+    "MaSach": "S01",
+    "KeSach": "K1",
+    "TinhTrangSach": "nguyên vẹn ok",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S02-C1",
+    "MaSach": "S02",
+    "KeSach": "K1",
+    "TinhTrangSach": "nguyên vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S02-C2",
+    "MaSach": "S02",
+    "KeSach": "K1",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S02-C3",
+    "MaSach": "S02",
+    "KeSach": "K1",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S02-C4",
+    "MaSach": "S02",
+    "KeSach": "K1",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S02-C5",
+    "MaSach": "S02",
+    "KeSach": "K1",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S03-C1",
+    "MaSach": "S03",
+    "KeSach": "K2",
+    "TinhTrangSach": "nguyên vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S03-C2",
+    "MaSach": "S03",
+    "KeSach": "K2",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S03-C3",
+    "MaSach": "S03",
+    "KeSach": "K2",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S03-C4",
+    "MaSach": "S03",
+    "KeSach": "K2",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S03-C5",
+    "MaSach": "S03",
+    "KeSach": "K2",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S04-C1",
+    "MaSach": "S04",
+    "KeSach": "K3",
+    "TinhTrangSach": "nguyên vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S04-C2",
+    "MaSach": "S04",
+    "KeSach": "K3",
+    "TinhTrangSach": "nguyên vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S04-C3",
+    "MaSach": "S04",
+    "KeSach": "K3",
+    "TinhTrangSach": "nguyên vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S04-C4",
+    "MaSach": "S04",
+    "KeSach": "K3",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S04-C5",
+    "MaSach": "S04",
+    "KeSach": "K3",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S05-C1",
+    "MaSach": "S05",
+    "KeSach": "K4",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S05-C2",
+    "MaSach": "S05",
+    "KeSach": "K4",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S05-C3",
+    "MaSach": "S05",
+    "KeSach": "K4",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S05-C4",
+    "MaSach": "S05",
+    "KeSach": "K4",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S05-C5",
+    "MaSach": "S05",
+    "KeSach": "K4",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S06-C1",
+    "MaSach": "S06",
+    "KeSach": "K5",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S06-C2",
+    "MaSach": "S06",
+    "KeSach": "K5",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S06-C3",
+    "MaSach": "S06",
+    "KeSach": "K5",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S06-C4",
+    "MaSach": "S06",
+    "KeSach": "K5",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S06-C5",
+    "MaSach": "S06",
+    "KeSach": "K5",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S07-C1",
+    "MaSach": "S07",
+    "KeSach": "K5",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S07-C2",
+    "MaSach": "S07",
+    "KeSach": "K5",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S07-C3",
+    "MaSach": "S07",
+    "KeSach": "K5",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S07-C4",
+    "MaSach": "S07",
+    "KeSach": "K5",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S07-C5",
+    "MaSach": "S07",
+    "KeSach": "K5",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S08-C1",
+    "MaSach": "S08",
+    "KeSach": "K6",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S08-C2",
+    "MaSach": "S08",
+    "KeSach": "K6",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S08-C3",
+    "MaSach": "S08",
+    "KeSach": "K6",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S08-C4",
+    "MaSach": "S08",
+    "KeSach": "K6",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S08-C5",
+    "MaSach": "S08",
+    "KeSach": "K6",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S09-C1",
+    "MaSach": "S09",
+    "KeSach": "K7",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S09-C2",
+    "MaSach": "S09",
+    "KeSach": "K7",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S09-C3",
+    "MaSach": "S09",
+    "KeSach": "K7",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S09-C4",
+    "MaSach": "S09",
+    "KeSach": "K7",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S09-C5",
+    "MaSach": "S09",
+    "KeSach": "K8",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S10-C1",
+    "MaSach": "S10",
+    "KeSach": "K1",
+    "TinhTrangSach": "nguyên vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S10-C2",
+    "MaSach": "S10",
+    "KeSach": "K1",
+    "TinhTrangSach": "nguyên vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S10-C3",
+    "MaSach": "S10",
+    "KeSach": "K1",
+    "TinhTrangSach": "nguyên vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S10-C4",
+    "MaSach": "S10",
+    "KeSach": "K1",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S10-C5",
+    "MaSach": "S10",
+    "KeSach": "K1",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S11-C1",
+    "MaSach": "S11",
+    "KeSach": "K5",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S11-C2",
+    "MaSach": "S11",
+    "KeSach": "K5",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S11-C3",
+    "MaSach": "S11",
+    "KeSach": "K5",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S11-C4",
+    "MaSach": "S11",
+    "KeSach": "K5",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S11-C5",
+    "MaSach": "S11",
+    "KeSach": "K5",
+    "TinhTrangSach": "Nguyên Vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S01-C6",
+    "MaSach": "S01",
+    "KeSach": "K1",
+    "TinhTrangSach": "tốt",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "C1",
+    "MaSach": "GG",
+    "KeSach": "G",
+    "TinhTrangSach": "OK",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "C2",
+    "MaSach": "GG",
+    "KeSach": "G",
+    "TinhTrangSach": "OK",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S01-C7",
+    "MaSach": "S01",
+    "KeSach": "K1",
+    "TinhTrangSach": "Nguyên vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S01-C8",
+    "MaSach": "S01",
+    "KeSach": "K1",
+    "TinhTrangSach": "Nguyên vẹn",
+    "TinhTrangMuon": "Trống"
+  },
+  {
+    "MaCuon": "S01-C9",
+    "MaSach": "S01",
+    "KeSach": "K1",
+    "TinhTrangSach": "Nguyên vẹn",
+    "TinhTrangMuon": "Trống"
+  }
+]

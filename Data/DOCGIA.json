@@ -1,0 +1,50 @@
+[
+  {
+    "MADOCGIA": "DG02",
+    "HOTEN": "Trần Lan P",
+    "GIOITINH": "Nữ",
+    "DIACHI": "Hải Phòng",
+    "DOITUONGDOCGIA": "Sinh viên",
+    "GHICHU": null
+  },
+  {
+    "MADOCGIA": "DG03",
+    "HOTEN": "Lê Quốc K",
+    "GIOITINH": "Nam",
+    "DIACHI": "Đà Nẵng",
+    "DOITUONGDOCGIA": "Giáo viên",
+    "GHICHU": null
+  },
+  {
+    "MADOCGIA": "DG04",
+    "HOTEN": "Phạm Thu H",
+    "GIOITINH": "Nữ",
+    "DIACHI": "HCM",
+    "DOITUONGDOCGIA": "Sinh viên",
+    "GHICHU": ""
+  },
+  {
+    "MADOCGIA": "DG05",
+    "HOTEN": "Hoàng Gia M",
+    "GIOITINH": "Nam",
+    "DIACHI": "HCM",
+    "DOITUONGDOCGIA": "Giáo viên",
+    "GHICHU": ""
+  },
+  {
+    "MADOCGIA": "DG06",
+    "HOTEN": "Nguyến Quang Dũng",
+    "GIOITINH": "Nam",
+    "DIACHI": "Cần Thơ",
+    "DOITUONGDOCGIA": "Sinh viên",
+    "GHICHU": "ẻgergerg"
+  },
+  {
+    "MADOCGIA": "DG07",
+    "HOTEN": "Nguyễn Lê Huy",
+    "GIOITINH": "Nam",
+    "DIACHI": "HÀ NỘI",
+    "DOITUONGDOCGIA": "Sinh Viên",
+    "GHICHU": ""
+  }
+]

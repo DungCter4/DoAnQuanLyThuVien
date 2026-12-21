@@ -1,0 +1,123 @@
+[
+  {
+    "MASACH": "S01",
+    "TENSACH": "Lập trình C",
+    "TENTACGIA": "Nguyễn Nhật Anh",
+    "NHAXB": "NXB Trẻ",
+    "CHUDE": "Công nghệ",
+    "SOLUONG": 9.0,
+    "DONGIA": 50000,
+    "NAMXB": 2018,
+    "GHICHU": null
+  },
+  {
+    "MASACH": "S02",
+    "TENSACH": "Thiết kế Web",
+    "TENTACGIA": "Hồ Minh Tâm",
+    "NHAXB": "NXB GD",
+    "CHUDE": "Công nghệ",
+    "SOLUONG": 5,
+    "DONGIA": 80000,
+    "NAMXB": 2020,
+    "GHICHU": null
+  },
+  {
+    "MASACH": "S03",
+    "TENSACH": "Toán cao cấp",
+    "TENTACGIA": "Võ Tuấn",
+    "NHAXB": "NXB KHTN",
+    "CHUDE": "Giáo trình",
+    "SOLUONG": 5,
+    "DONGIA": 70000,
+    "NAMXB": 2015,
+    "GHICHU": null
+  },
+  {
+    "MASACH": "S04",
+    "TENSACH": "Văn học Việt Nam",
+    "TENTACGIA": "Tô Hoài",
+    "NHAXB": "NXB VH",
+    "CHUDE": "Văn học",
+    "SOLUONG": 5,
+    "DONGIA": 60000,
+    "NAMXB": 2012,
+    "GHICHU": null
+  },
+  {
+    "MASACH": "S05",
+    "TENSACH": "Tiếng Anh cơ bản",
+    "TENTACGIA": "Lê Hồng Ngân",
+    "NHAXB": "NXB GD",
+    "CHUDE": "Ngôn ngữ",
+    "SOLUONG": 5,
+    "DONGIA": 45000.0,
+    "NAMXB": 2018.0,
+    "GHICHU": ""
+  },
+  {
+    "MASACH": "S06",
+    "TENSACH": "Kinh tế vi mô",
+    "TENTACGIA": "Trần Mạnh",
+    "NHAXB": "NXB Kinh Tế",
+    "CHUDE": "Kinh tế",
+    "SOLUONG": 5,
+    "DONGIA": 90000,
+    "NAMXB": 2017,
+    "GHICHU": null
+  },
+  {
+    "MASACH": "S07",
+    "TENSACH": "Marketing căn bản",
+    "TENTACGIA": "Ngô Thị Thu",
+    "NHAXB": "NXB Kinh tế",
+    "CHUDE": "Kinh tế",
+    "SOLUONG": 5,
+    "DONGIA": 120000,
+    "NAMXB": 2021,
+    "GHICHU": null
+  },
+  {
+    "MASACH": "S08",
+    "TENSACH": "Lịch sử thế giới",
+    "TENTACGIA": "Phạm Văn Nam",
+    "NHAXB": "NXB Văn Hóa",
+    "CHUDE": "Lịch sử",
+    "SOLUONG": 5,
+    "DONGIA": 55000,
+    "NAMXB": 2016,
+    "GHICHU": null
+  },
+  {
+    "MASACH": "S09",
+    "TENSACH": "Tiểu thuyết Conan",
+    "TENTACGIA": "Aoyama Gosho",
+    "NHAXB": "NXB Trẻ",
+    "CHUDE": "Truyện tranh",
+    "SOLUONG": 5,
+    "DONGIA": 30000,
+    "NAMXB": 2014,
+    "GHICHU": null
+  },
+  {
+    "MASACH": "S10",
+    "TENSACH": "C++",
+    "TENTACGIA": "Tuấn Quang",
+    "NHAXB": "NXB vui tươi",
+    "CHUDE": "Công nghệ",
+    "SOLUONG": 5,
+    "DONGIA": 15000.0,
+    "NAMXB": 2008.0,
+    "GHICHU": ""
+  },
+  {
+    "MASACH": "S11",
+    "TENSACH": "Học cách làm giàu",
+    "TENTACGIA": "Nguyễn Tài",
+    "NHAXB": "NXB GD",
+    "CHUDE": "Kinh tế",
+    "SOLUONG": 5,
+    "DONGIA": 75000.0,
+    "NAMXB": 2018.0,
+    "GHICHU": ""
+  }
+]
